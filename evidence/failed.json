@@ -1,0 +1,137 @@
+{
+  "id": "01a2bba3-f83b-7647-9d53-0fe9325f5a57",
+  "name": "VisitDesk",
+  "trace_id": "01a2bba3-f83b-7647-9d53-0fe9325f5a57",
+  "dotted_order": "20261228T075335035313Z01a2bba3-f83b-7647-9d53-0fe9325f5a57",
+  "parent_run_id": null,
+  "start_time": "2026-12-28 07:53:35.035313+00:00",
+  "end_time": "2026-12-28 07:53:35.037824+00:00",
+  "run_type": "chain",
+  "inputs": {
+    "visit": "V09",
+    "original": [
+      "T3",
+      "09-11"
+    ],
+    "busy": [
+      [
+        "T1",
+        "09-11"
+      ],
+      [
+        "T2",
+        "09-11"
+      ],
+      [
+        "T1",
+        "11-13"
+      ],
+      [
+        "T2",
+        "11-13"
+      ],
+      [
+        "T1",
+        "16-18"
+      ],
+      [
+        "T3",
+        "11-13"
+      ],
+      [
+        "T1",
+        "14-16"
+      ],
+      [
+        "T2",
+        "14-16"
+      ],
+      [
+        "T3",
+        "09-11"
+      ],
+      [
+        "T2",
+        "16-18"
+      ]
+    ],
+    "key": {
+      "digit": "1"
+    },
+    "turns": []
+  },
+  "outputs": {},
+  "error": "ValueError('Invalid webhook payload: key must be text or null')",
+  "tags": [],
+  "child_runs": [
+    {
+      "id": "01a2bba3-f83c-71ca-8ba8-0cb1eb6e648b",
+      "name": "calling",
+      "trace_id": "01a2bba3-f83b-7647-9d53-0fe9325f5a57",
+      "dotted_order": "20261228T075335035313Z01a2bba3-f83b-7647-9d53-0fe9325f5a57.20261228T075335035313Z01a2bba3-f83c-71ca-8ba8-0cb1eb6e648b",
+      "parent_run_id": "01a2bba3-f83b-7647-9d53-0fe9325f5a57",
+      "start_time": "2026-12-28 07:53:35.035313+00:00",
+      "end_time": "2026-12-28 07:53:35.036818+00:00",
+      "run_type": "chain",
+      "inputs": {
+        "visit": "V09",
+        "original": [
+          "T3",
+          "09-11"
+        ],
+        "busy": [
+          [
+            "T1",
+            "09-11"
+          ],
+          [
+            "T2",
+            "09-11"
+          ],
+          [
+            "T1",
+            "11-13"
+          ],
+          [
+            "T2",
+            "11-13"
+          ],
+          [
+            "T1",
+            "16-18"
+          ],
+          [
+            "T3",
+            "11-13"
+          ],
+          [
+            "T1",
+            "14-16"
+          ],
+          [
+            "T2",
+            "14-16"
+          ],
+          [
+            "T3",
+            "09-11"
+          ],
+          [
+            "T2",
+            "16-18"
+          ]
+        ],
+        "key": {
+          "digit": "1"
+        },
+        "turns": []
+      },
+      "outputs": {},
+      "error": "ValueError('Invalid webhook payload: key must be text or null')",
+      "tags": [
+        "graph:step:1"
+      ],
+      "child_runs": []
+    }
+  ]
+}

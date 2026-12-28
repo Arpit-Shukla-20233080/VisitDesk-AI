@@ -1,0 +1,44 @@
+VisitDesk | Eight-case walkthrough
+
+00:00  Ten homes are on tomorrow’s schedule. Which ones should we actually visit?
+00:05  Let’s start with Neha. I’ll simulate her call here.
+00:09  She presses one to confirm, then asks about the visit fee.
+00:14  The price list says ₹299 for inspection. Repairs are extra.
+00:19  She gives the rest of her details in Hindi.
+00:22  LangChain turns her reply into these fields.
+00:25  Now watch what happens when Kiran presses seven by mistake.
+00:30  He gets one more chance to choose a valid key.
+00:33  There’s no second choice, so his booking stays on hold.
+00:37  Nitin never picks up. That’s a different situation.
+00:41  The agent records no answer. A dispatcher can check whether to try again.
+00:47  Riya presses one. At first, she’s confirmed.
+00:51  Then she says, “Actually, I will not be home.”
+00:54  Her latest reply wins. Her slot opens up, and a person handles rebooking.
+01:00  Zoya says, “Come sometime after lunch, maybe.”
+01:04  Would you put that down as two o’clock?
+01:08  The agent leaves the time blank and asks for clarification.
+01:12  Ravi needs to move his fridge repair to the morning.
+01:17  He asks for nine to eleven, but all three technicians are booked.
+01:21  He gets two alternatives. His four o’clock visit stays put until he agrees.
+01:27  Tara confirms, then mentions a burning smell coming from her washer.
+01:31  The agent gives a safety warning and flags the call as urgent.
+01:36  LangGraph pauses here for a dispatcher.
+01:39  Acknowledging the alert still leaves the visit blocked.
+01:44  Isha wants to know how much the whole repair will cost.
+01:47  Remember that inspection fee? It won’t cover this question.
+01:51  The agent admits it doesn’t know and passes the question on.
+01:56  Arun has a different request. “Do not call me again.”
+02:00  That stops future calls. His booking still needs checking.
+02:04  Here are all eight referrals, with Tara’s alert first.
+02:08  One last call. Sam presses two to cancel, freeing a second slot.
+02:12  Watch the waiting list. Maya and Noor have already agreed to these times.
+02:17  Maya takes Sam’s slot. Noor takes Riya’s.
+02:21  With holds hidden, just three visits are ready.
+02:25  Let’s check the saved database run.
+02:28  This key prevents a technician being booked twice.
+02:31  The PostgreSQL query lists tomorrow’s visits by technician. We get the same three jobs.
+02:37  Here’s Tara’s saved conversation and decision in MongoDB.
+02:42  This query finds all eight cases sent to a person.
+02:46  In LangSmith, we can follow Neha’s call from retrieval to confirmation.
+02:51  This failed trace shows a malformed keypad event stopping at the first step.
+02:55  Now we can export three visits, including both replacements.

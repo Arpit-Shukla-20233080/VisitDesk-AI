@@ -1,0 +1,202 @@
+﻿1
+00:00:00,380 --> 00:00:05,130
+Ten homes are on tomorrow’s schedule.
+Which ones should we actually visit?
+
+2
+00:00:05,900 --> 00:00:09,725
+Let’s start with Neha.
+I’ll simulate her call here.
+
+3
+00:00:09,910 --> 00:00:13,960
+She presses one to confirm,
+then asks about the visit fee.
+
+4
+00:00:14,160 --> 00:00:19,060
+The price list says ₹299 for
+inspection. Repairs are extra.
+
+5
+00:00:19,200 --> 00:00:22,210
+She gives the rest of her details in Hindi.
+
+6
+00:00:22,320 --> 00:00:25,460
+LangChain turns her reply into these fields.
+
+7
+00:00:25,720 --> 00:00:29,860
+Now watch what happens when
+Kiran presses seven by mistake.
+
+8
+00:00:30,070 --> 00:00:33,490
+He gets one more chance
+to choose a valid key.
+
+9
+00:00:33,630 --> 00:00:37,410
+There’s no second choice,
+so his booking stays on hold.
+
+10
+00:00:37,690 --> 00:00:41,545
+Nitin never picks up.
+That’s a different situation.
+
+11
+00:00:41,740 --> 00:00:46,912
+The agent records no answer.
+A dispatcher can check whether to try again.
+
+12
+00:00:47,700 --> 00:00:51,230
+Riya presses one. At first, she’s confirmed.
+
+13
+00:00:51,400 --> 00:00:54,600
+Then she says, “Actually,
+I will not be home.”
+
+14
+00:00:54,790 --> 00:00:59,830
+Her latest reply wins. Her slot opens
+up, and a person handles rebooking.
+
+15
+00:01:00,070 --> 00:01:03,549
+Zoya says, “Come sometime
+after lunch, maybe.”
+
+16
+00:01:04,800 --> 00:01:07,688
+Would you put that down as two o’clock?
+
+17
+00:01:08,320 --> 00:01:12,330
+The agent leaves the time blank
+and asks for clarification.
+
+18
+00:01:12,610 --> 00:01:16,345
+Ravi needs to move his fridge
+repair to the morning.
+
+19
+00:01:17,070 --> 00:01:21,330
+He asks for nine to eleven,
+but all three technicians are booked.
+
+20
+00:01:21,500 --> 00:01:26,762
+He gets two alternatives. His four
+o’clock visit stays put until he agrees.
+
+21
+00:01:27,150 --> 00:01:31,670
+Tara confirms, then mentions a
+burning smell coming from her washer.
+
+22
+00:01:31,880 --> 00:01:35,960
+The agent gives a safety warning
+and flags the call as urgent.
+
+23
+00:01:36,150 --> 00:01:39,570
+LangGraph pauses here for a dispatcher.
+
+24
+00:01:39,810 --> 00:01:43,554
+Acknowledging the alert still
+leaves the visit blocked.
+
+25
+00:01:44,100 --> 00:01:47,921
+Isha wants to know how much
+the whole repair will cost.
+
+26
+00:01:47,980 --> 00:01:51,740
+Remember that inspection fee?
+It won’t cover this question.
+
+27
+00:01:51,860 --> 00:01:55,870
+The agent admits it doesn’t know
+and passes the question on.
+
+28
+00:01:56,140 --> 00:02:00,053
+Arun has a different request.
+“Do not call me again.”
+
+29
+00:02:00,900 --> 00:02:04,440
+That stops future calls.
+His booking still needs checking.
+
+30
+00:02:04,440 --> 00:02:07,900
+Here are all eight referrals,
+with Tara’s alert first.
+
+31
+00:02:08,080 --> 00:02:12,700
+One last call. Sam presses two to
+cancel, freeing a second slot.
+
+32
+00:02:12,960 --> 00:02:17,270
+Watch the waiting list. Maya and Noor
+have already agreed to these times.
+
+33
+00:02:17,550 --> 00:02:21,183
+Maya takes Sam’s slot. Noor takes Riya’s.
+
+34
+00:02:21,370 --> 00:02:24,774
+With holds hidden, just
+three visits are ready.
+
+35
+00:02:25,100 --> 00:02:28,119
+Let’s check the saved database run.
+
+36
+00:02:28,300 --> 00:02:31,700
+This key prevents a technician
+being booked twice.
+
+37
+00:02:31,900 --> 00:02:37,607
+The PostgreSQL query lists tomorrow’s visits
+by technician. We get the same three jobs.
+
+38
+00:02:37,940 --> 00:02:42,160
+Here’s Tara’s saved conversation
+and decision in MongoDB.
+
+39
+00:02:42,320 --> 00:02:46,070
+This query finds all eight
+cases sent to a person.
+
+40
+00:02:46,260 --> 00:02:50,970
+In LangSmith, we can follow Neha’s
+call from retrieval to confirmation.
+
+41
+00:02:51,000 --> 00:02:55,660
+This failed trace shows a malformed
+keypad event stopping at the first step.
+
+42
+00:02:55,840 --> 00:02:59,890
+Now we can export three visits,
+including both replacements.

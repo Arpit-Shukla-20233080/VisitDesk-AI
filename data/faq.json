@@ -1,0 +1,103 @@
+[
+  {
+    "id": "P1",
+    "topic": "visit fee",
+    "terms": [
+      "visit fee",
+      "inspection fee",
+      "visit charge",
+      "inspection cost",
+      "जांच शुल्क",
+      "विजिट चार्ज"
+    ],
+    "en": "The inspection visit is ₹299. Parts and repair labour are separate.",
+    "hi": "जाँच का शुल्क ₹299 है। पुर्जे और मरम्मत अलग हैं।"
+  },
+  {
+    "id": "P2",
+    "topic": "cleaning",
+    "terms": [
+      "ac cleaning",
+      "एसी सफाई"
+    ],
+    "en": "Standard AC cleaning costs ₹499, excluding repairs.",
+    "hi": "एसी की सामान्य सफाई ₹499 है। मरम्मत अलग है।"
+  },
+  {
+    "id": "F1",
+    "topic": "payment",
+    "terms": [
+      "payment methods",
+      "how can i pay",
+      "accept upi",
+      "भुगतान",
+      "यूपीआई"
+    ],
+    "en": "We accept UPI and cash after the visit.",
+    "hi": "विज़िट के बाद यूपीआई या नकद भुगतान कर सकते हैं।"
+  },
+  {
+    "id": "F2",
+    "topic": "presence",
+    "terms": [
+      "who should be home",
+      "adult present",
+      "घर पर कौन"
+    ],
+    "en": "An adult must be at home during the visit.",
+    "hi": "विज़िट के समय घर पर कोई वयस्क होना चाहिए।"
+  },
+  {
+    "id": "F3",
+    "topic": "service windows",
+    "terms": [
+      "visit times",
+      "appointment slots",
+      "time windows",
+      "available timings",
+      "समय स्लॉट",
+      "कौन से समय"
+    ],
+    "en": "The service windows are 9–11 am, 11 am–1 pm, 2–4 pm and 4–6 pm. Availability must be checked.",
+    "hi": "समय सुबह 9–11, 11–1, दोपहर 2–4 और शाम 4–6 हैं। उपलब्धता जाँचना ज़रूरी है।"
+  },
+  {
+    "id": "F4",
+    "topic": "change a booking",
+    "terms": [
+      "reschedule",
+      "move my appointment",
+      "change my appointment",
+      "change the time",
+      "समय बदल",
+      "समय बदलना"
+    ],
+    "en": "Press 3 and give your preferred time. If it is full, a dispatcher will help you choose another window.",
+    "hi": "3 दबाकर अपना पसंदीदा समय बताएं। समय उपलब्ध न होने पर डिस्पैचर मदद करेगा।"
+  },
+  {
+    "id": "F5",
+    "topic": "cancel a visit",
+    "terms": [
+      "how do i cancel",
+      "how can i cancel",
+      "how to cancel",
+      "रद्द कैसे"
+    ],
+    "en": "Press 2 to cancel tomorrow’s visit. This releases the reserved time.",
+    "hi": "कल की विज़िट रद्द करने के लिए 2 दबाएं। यह समय खाली हो जाएगा।"
+  },
+  {
+    "id": "F6",
+    "topic": "visit details",
+    "terms": [
+      "details do you need",
+      "information do you need",
+      "what should i tell",
+      "क्या जानकारी",
+      "कौन सी जानकारी"
+    ],
+    "en": "Share the appliance problem, a nearby landmark and your preferred two-hour window.",
+    "hi": "उपकरण की समस्या, पास की पहचान और दो घंटे का पसंदीदा समय बताएं।"
+  }
+]

@@ -1,0 +1,10 @@
+{"input":"Fridge leaking, near City Park, 09-11","output":{"problem":"Fridge leaking","landmark":"City Park","slot":"09-11","intent":"details"}}
+{"input":"फ्रिज ठंडा नहीं हो रहा, पास मेट्रो गेट, सुबह 9 से 11","output":{"problem":"फ्रिज ठंडा नहीं हो रहा","landmark":"मेट्रो गेट","slot":"09-11","intent":"details"}}
+{"input":"Washer stuck, by Blue Tower, 2 to 4 pm","output":{"problem":"Washer stuck","landmark":"Blue Tower","slot":"14-16","intent":"details"}}
+{"input":"पंखा बंद है, बैंक के पास, ४ से ६ बजे","output":{"problem":"पंखा बंद है","landmark":"बैंक","slot":"16-18","intent":"details"}}
+{"input":"AC noisy, opposite Park, 11-13","output":{"problem":"AC noisy","landmark":"Park","slot":"11-13","intent":"details"}}
+{"input":"Actually, I will not be home","output":{"problem":null,"landmark":null,"slot":null,"intent":"unavailable"}}
+{"input":"कल फोन मत करना","output":{"problem":null,"landmark":null,"slot":null,"intent":"opt_out"}}
+{"input":"Washer has a burning smell","output":{"problem":"Washer has a burning smell","landmark":null,"slot":null,"intent":"urgent"}}
+{"input":"शायद दोपहर में","output":{"problem":null,"landmark":null,"slot":null,"intent":"unclear"}}
+{"input":"What is the visit fee?","output":{"problem":null,"landmark":null,"slot":null,"intent":"question"}}

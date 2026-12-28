@@ -1,0 +1,15 @@
+langgraph==1.0.5
+langgraph-sdk==0.3.1
+langgraph-checkpoint==3.0.1
+langgraph-prebuilt==1.0.10
+langchain==1.2.3
+langchain-core==1.2.7
+langchain-ollama==1.0.1
+langsmith==0.6.4
+orjson==3.11.5
+pydantic==2.14.4
+psycopg[binary]==3.2.13
+pymongo==4.20.3
+python-dotenv==1.2.5
+tzdata==2026.6
+pytest==9.2.0
